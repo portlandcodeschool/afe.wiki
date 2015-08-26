@@ -4,6 +4,7 @@ Currently, this is an area for instructors to discuss the class and plan upgrade
 
 ***
 
+<img src="https://maxcdn.icons8.com/iOS7/PNG/50/Healthcare/groups-50.png" title="User Groups" width="50">
 # Team
 
 * Al Zimmerman - producer, instructor, content author
