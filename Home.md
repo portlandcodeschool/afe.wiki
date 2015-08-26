@@ -32,6 +32,8 @@ The content of the course appears [in table form at this google spreadsheet](htt
 
 # Not in Scope
 
-The last time we ran this class, we had another theme of _Data-Driven Content_ which included JSON, AJAX, local storage and using back ends. While this was useful, it added substantial effort and distracted students from going deeper into the other themes. To keep JavaScript content alive and help students progress and prepare for full-stack classes, the JS component of the course will support the _Interactivity_ theme.
+The last time we ran this class, we had another theme of _Data-Driven Content_ which included JSON, AJAX, local storage and using back ends. While this was useful, it added substantial effort and distracted students from going deeper into the other themes. This time, we'll prepare this code ahead of time and provide it to students.
+
+To keep JavaScript content alive and help students progress and prepare for full-stack classes, the JS component of the course will support the _Interactivity_ theme, primarily through event handlers that manipulate the UI and form validation support.
 
 We mentioned LESS and SASS in previous materials but we are dropping LESS. 
