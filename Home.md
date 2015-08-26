@@ -17,7 +17,7 @@ For the September 2015 run, it will primarily be Al, Kristin and Steph.
 
 
 ***
-# Themes
+<h1><img src="https://maxcdn.icons8.com/iOS7/PNG/50/User_Interface/content-50.png" title="Content" width="50"> Themes</h1>
 
 The outcomes, learning activities, and content are organized into several themes. These themes should be relevant to practicing Front End web developers.
 
@@ -31,7 +31,7 @@ Student work should involve more than one theme at a time. For example, SASS wor
 
 The content of the course appears [in table form at this google spreadsheet](https://docs.google.com/a/portlandcodeschool.com/spreadsheets/d/10rZJO0FCyQq4mAaGdIcP_Al3-XFwOAWzVul8SQoKbv8/edit?usp=sharing)
 
-# Not in Scope
+<h1><img src="https://maxcdn.icons8.com/iOS7/PNG/50/Industry/poison-50.png" title="Poison" width="50"> Not in Scope</h1>
 
 The last time we ran this class, we had another theme of _Data-Driven Content_ which included JSON, AJAX, local storage and using back ends. While this was useful, it added substantial effort and distracted students from going deeper into the other themes. This time, we'll prepare this code ahead of time and provide it to students.
 
