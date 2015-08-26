@@ -11,7 +11,7 @@ Is it possible to provide students with a template site that they can fork with 
 * able to add new cards with a simple ugly form
 * includes basic Selenium tests for glossary term and card creation
 
-<img src="http://icons8.github.io/flat-color-icons/svg/decision.svg" alt="question" style="width: 25px;"/>
+<img src="http://icons8.github.io/flat-color-icons/svg/decision.svg" height = "25px" width="25px"/>
 Could this be based on Stephanie's work for the class and extended by Al?
 
 Each week, students would add to the notebook
