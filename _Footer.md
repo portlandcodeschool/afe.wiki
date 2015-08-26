@@ -1,0 +1,1 @@
+Contents of this wiki are copyright of the respective authors, used with permission by Portland Code School. 
