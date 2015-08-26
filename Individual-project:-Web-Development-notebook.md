@@ -11,18 +11,30 @@ Is it possible to provide students with a template site that they can fork with 
 * able to add new cards with a simple ugly form
 * includes basic Selenium tests for glossary term and card creation
 
-<img src="http://icons8.github.io/flat-color-icons/svg/decision.svg" height = "25px" width="25px"/>
+<img src="http://icons8.github.io/flat-color-icons/svg/decision.svg" height = "64px" width="64px"/>
 Could this be based on Stephanie's work for the class and extended by Al?
 
 Each week, students would add to the notebook
-Week 1: convert old styles to SASS, add hover effects to cards
-week 2: Create flip cards with CSS transitions and animations
-week 3: improve form usability
+
+1. Week 1: convert old styles to SASS using _material design_ design language; add hover effects to cards 
+1. week 2: Create flip cards with CSS transitions and animations
+1. week 3: improve form usability
 
 Each of these exercises should reinforce thematic work and should take 2-5 hours to accomplish for the average student.
 
 Data model:
 
-Glossary:
-word: string
-definition: paragraph
+    glossary:
+        word: string
+        definition: paragraph
+
+    card:
+        front title: string
+        front icon URL: string
+        front background image URL: string
+        front content: html [note 1]
+        back title: string
+        back content: html
+        back background image URL: string
+
+[Note 1] start out with text to avoid security problems? Provide a WYSIWYG tiny editor?
