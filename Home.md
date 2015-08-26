@@ -28,6 +28,7 @@ Student work should involve more than one theme at a time. For example, SASS wor
 * **Testing** - Introduction to testing principles, end-to-end or acceptance testing with Selenium IDE
 * **Interactivity** - mechanisms of interactivity (links, forms, JavaScript), supporting micro interactions to support enhanced user interfaces (mostly around form usability).
 
+The content of the course appears [in table form at this google spreadsheet](https://docs.google.com/a/portlandcodeschool.com/spreadsheets/d/10rZJO0FCyQq4mAaGdIcP_Al3-XFwOAWzVul8SQoKbv8/edit?usp=sharing)
 
 # Not in Scope
 
