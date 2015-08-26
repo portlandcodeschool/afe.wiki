@@ -14,7 +14,7 @@ This should be useable by students as a portfolio piece.
 
 
 
-<h1><img src="https://maxcdn.icons8.com/windows8/PNG/48/Logos/github_copyrighted-48.png" title="GitHub" width="48"> Given: Repository to fork</h1>
+<h2><img src="https://maxcdn.icons8.com/windows8/PNG/48/Logos/github_copyrighted-48.png" title="GitHub" width="48"> Given: Repository to fork</h2>
 
 Each team will fork an _existing code base_   of unstyled HTML and JavaScript to 
 
@@ -24,7 +24,7 @@ Each team will fork an _existing code base_   of unstyled HTML and JavaScript to
 * Display a list of animals
 * Display one animal in a separate page
 
-<h1><img src=""https://maxcdn.icons8.com/iOS7/PNG/50/Editing/overview_pages_3-50.png" title="wireframe" width="48"> Given: Client Design</h1>
+<h2><img src="https://maxcdn.icons8.com/iOS7/PNG/50/Editing/overview_pages_3-50.png" title="Page Overview 3" width="50"> Given: Client Design</h2>
 
 Each team will receive the same _client design_ in the form of
 
@@ -32,8 +32,8 @@ Each team will receive the same _client design_ in the form of
 * page-flow diagram
 * style swatches & guidelines
 
-<h1><img src="http://icons8.github.io/flat-color-icons/svg/todo_list.svg" height="64" width="64"/>
- Activity</h1>
+<h2><img src="http://icons8.github.io/flat-color-icons/svg/todo_list.svg" height="64" width="64"/>
+ Activity</h2>
 
 0. Evaluate given site design to determine if it can be coded or not
 0. Adjust design to be codeable in the four week period
