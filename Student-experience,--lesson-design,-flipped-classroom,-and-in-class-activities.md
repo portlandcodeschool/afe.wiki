@@ -20,6 +20,10 @@ So, our goal for this class is to teach topics using the following sequence:
 
 5. The students are sent home again to build something more complex using the skills that they learned at home, practiced, and asked questions about in class.
 
+In class, the experience we want for students is "Small Victories" - where they are presented with a challenge, they struggle, they help each other, and they succeed. This should happen frequently.
+
+
+
 # Screencasts
 
 For now, all students get Treehouse subscriptions. So, let's start with that. If there's a screencast in Treehouse for a given subject, that's a good enough place to start. There may be better ones out there, but we can't fix everything all at once. So, for example, Treehouse has a pretty comprehensive series on SASS/SCSS.
@@ -33,3 +37,14 @@ codeschool.com
 # Reading 
 There are a couple of tutorials on line that we've used before and have gotten good reviews.
 
+# Interactives
+
+I'm not sure codecademy.com covers any of what we're doing?
+
+# in-class exercises
+
+These are small things that allow students to both practice what they've learned and start doing the at-home projects. Sometimes, it's enough to start the at-home projects but the main thing is to have small victories in class.
+
+# Projects
+
+The notebook and the animal adoption agency should include elements that put every thing they've learned into practice.
