@@ -19,3 +19,17 @@ So, our goal for this class is to teach topics using the following sequence:
 4. The instructor is free to do mini lectures and the mini code that illustrate points that students are having trouble with. This is fine.
 
 5. The students are sent home again to build something more complex using the skills that they learned at home, practiced, and asked questions about in class.
+
+# Screencasts
+
+For now, all students get Treehouse subscriptions. So, let's start with that. If there's a screencast in Treehouse for a given subject, that's a good enough place to start. There may be better ones out there, but we can't fix everything all at once. So, for example, Treehouse has a pretty comprehensive series on SASS/SCSS.
+
+For topics that aren't covered by Treehouse, we need to find other introductory screencasts. These can be tutorials or conference presentations. Likely sources are:
+
+youtube
+tuts+
+codeschool.com
+
+# Reading 
+There are a couple of tutorials on line that we've used before and have gotten good reviews.
+
