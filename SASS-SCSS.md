@@ -2,6 +2,9 @@
 
 
 
+It is really important to use flipped classroom techniques and provide students with a self-paced method to learn basic concepts outside of class and practice those concepts in class.
+
+Every student has a Treehouse account. Treehouse has an introductory sequence of SASS classes. If they are good enough, we should use them.
 
 We need to watch these and see 
 1) are they still relevant
