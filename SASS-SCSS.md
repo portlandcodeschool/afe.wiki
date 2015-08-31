@@ -16,5 +16,15 @@ http://teamtreehouse.com/library/advanced-sass
 
 http://teamtreehouse.com/library/modular-css-with-sass
 
-I don't know if we need to go all the way into Compass. Do we?
+I don't know if we need to go all the way into Compass. Do we? There are lots of cool things in there.
 http://teamtreehouse.com/library/compass-basics
+
+
+There's another set of videos I've seen on SitePoint Premium, previewed here:
+https://www.youtube.com/watch?v=nbcfeVl4gyI
+
+and sold here:
+http://css-snippets.com/sass-courses/step-by-step-sass/
+http://css-snippets.com/sass-courses/the-next-step-sass-compass/
+
+For an additional $45 over Treehouse, I'm not sure of the additional value.
