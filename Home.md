@@ -8,9 +8,10 @@ Currently, this is an area for instructors to discuss the class and plan upgrade
  Team</h1>
 
 * Al Zimmerman - producer, instructor, content author
-* Jaime Panaia - former co-instructor, content author
-* Stephanie Argy - teaching assistant, content author
 * Kristin Valentine - co-instructor, content expert
+* Stephanie Argy - teaching assistant, content author
+* Jaime Panaia - former co-instructor, content author
+* Matthew King - teaching assistant
 * Stacy Fabian - teaching assistant, content author
 
 For the September 2015 run, it will primarily be Al, Kristin and Steph.
