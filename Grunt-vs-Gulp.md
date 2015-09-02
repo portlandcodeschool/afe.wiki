@@ -1,3 +1,24 @@
+
+Tools
+
+This theme of the course makes the developer's life easier
+
+
+#Outcomes:
+
+Be able to describe why tools are useful and what specific types of tools do
+Install and maintain their personal tool set
+Modify the behavior of specific tools to customize them
+Organize projects to make sure that a particular tool chain is in place
+
+#Tool types
+
+Task automation - reducing the work for common tasks and improving reliability
+Preprocessors
+
+
+# Grunt vs Gulp
+
 One of the main themes of the class is _tools_. So our choice of task running is critical. We need to teach either grunt or gulp or both.
 
 Today I [az] am under the following impressions:
