@@ -1,14 +1,11 @@
-'Sorry, Kristin, I couldn't wait! :-) --well FINE then! (just testing)
-
-
 
 # Self-paced learning resources
 It is really important to use flipped classroom techniques and provide students with a self-paced method to learn basic concepts outside of class and practice those concepts in class.
 
 ##Screencasts
-Every student has a Treehouse account. Treehouse has an introductory sequence of SASS classes. If they are good enough, we should use them.
+Every student has a Treehouse account. Treehouse has an introductory sequence of Sass classes. If they are good enough, we should use them.
 
-We need to watch these and see 
+We need to watch these and see
 1) are they still relevant
 2) do they get students to where they need to be for the projects (and for real-world work)?
 
@@ -39,3 +36,35 @@ I have a copy you can look at if you like. There are others I can add to this li
 ## Interactive tutorials
 
 Are there any?
+
+#Week-by-week
+
+##Intro to SASS
+* How preprocessors work
+* Variables & nesting
+* Parent & selectors
+* commenting and output styles
+* Review your output--ie, common pitfalls of beginners
+
+##SASS & Gulp/Grunt + next level
+* Let's get Sass running with Autoprefixer, watching and error reporting
+* File Directory setup, partials and manifest files
+* Mixins and Functions - mixins will be more important for most students
+* By using mixins, we can use libraries like Bourbon, Compass or roll our own (create your own useful library)
+
+##Debugging SASS
+* Source maps
+* Editing Sass directly from Chrome (?)
+
+##SASS and responsive development
+* Extends and placeholders
+* Extends + media queries
+* how we can use functions and extends to create a grid system
+* how we can use variables to keep media queries consistent
+* nest media queries inside selectors for easier viewing, rather then all at the end (blah)
+* more...
+
+##SASS and styleguides
+* ultimate ability to make consistency
+* can easily create themeable websites, so colors and fonts can be swapped out in an instant
+* best example is in working with something like Bootstrap, which is essentially a complicated styleguide. let's run through an example of processing Bootstrap (or some other front end framework).
