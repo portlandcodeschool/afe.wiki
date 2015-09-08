@@ -39,24 +39,24 @@ Are there any?
 
 #Week-by-week
 
-##Intro to SASS
+##Intro to Sass
 * How preprocessors work
 * Variables & nesting
 * Parent & selectors
 * commenting and output styles
 * Review your output--ie, common pitfalls of beginners
 
-##SASS & Gulp/Grunt + next level
+##Sass & Gulp/Grunt + next level
 * Let's get Sass running with Autoprefixer, watching and error reporting
 * File Directory setup, partials and manifest files
 * Mixins and Functions - mixins will be more important for most students
 * By using mixins, we can use libraries like Bourbon, Compass or roll our own (create your own useful library)
 
-##Debugging SASS
+##Debugging Sass
 * Source maps
 * Editing Sass directly from Chrome (?)
 
-##SASS and responsive development
+##Sass and responsive development
 * Extends and placeholders
 * Extends + media queries
 * how we can use functions and extends to create a grid system
@@ -64,7 +64,7 @@ Are there any?
 * nest media queries inside selectors for easier viewing, rather then all at the end (blah)
 * more...
 
-##SASS and styleguides
+##Sass and styleguides
 * ultimate ability to make consistency
 * can easily create themeable websites, so colors and fonts can be swapped out in an instant
 * best example is in working with something like Bootstrap, which is essentially a complicated styleguide. let's run through an example of processing Bootstrap (or some other front end framework).
