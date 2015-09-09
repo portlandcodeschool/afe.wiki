@@ -76,10 +76,10 @@ Incorporate into presentation/topic page
 
 ## Introductory/conceptual
 * SCSS syntax is a superset of CSS - everything you know still works, you just get to add new & cool techniques
-* SASS is more efficient (it does more with less code) and expressive (it is better at describing what is going on)
+* Sass is more efficient (it does more with less code) and expressive (it is better at describing what is going on)
 
 ## Project organization
-* The SASS `@import` directive and the use of underscore names allows well-structured file organization. Names with leading underscores are not converted to CSS by themselves, they are imported into the primary SASS file. (http://thesassway.com/beginner/how-to-structure-a-sass-project). This is, like many of the techniques taught in this class, overkill for small projects but a matter of survival in larger projects.
+* The Sass `@import` directive and the use of underscore names allows well-structured file organization. Names with leading underscores are not converted to CSS by themselves, they are imported into the primary SASS file. (http://thesassway.com/beginner/how-to-structure-a-sass-project). This is, like many of the techniques taught in this class, overkill for small projects but a matter of survival in larger projects.
 
 ## Responsive Design
 * Use variables to keep track of breakpoints (http://bradfrost.com/blog/post/7-habits-of-highly-effective-media-queries/)
