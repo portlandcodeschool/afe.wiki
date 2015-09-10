@@ -72,14 +72,25 @@ Are there any?
 
 #Notes
 
+Required reading: http://sass-lang.com/guide
+
 Incorporate into presentation/topic page
 
 ## Introductory/conceptual
 * SCSS syntax is a superset of CSS - everything you know still works, you just get to add new & cool techniques
 * Sass is more efficient (it does more with less code) and expressive (it is better at describing what is going on)
+* **Variables** are a way to store things (colors, font stacks, other CSS values) that you want to reuse many places. They also make things more understandable by allowing you to name things (like `$warning-color`) instead of just the hex value.
+* **Nesting** lets you take advantage of hierarchy. You can structure your stylesheets like you structure your HTML. It makes complicated things easier to understand.
+* **Partials** are Sass files with little snippets of code. A good partial is focused on one thing and very modular. Partials _can_ make it a little harder to find things when you are new to a project, but good file nameing conventions fix that.  A partial is simply a Sass file named with a leading underscore. Names with leading underscores are not converted to CSS by themselves, they are imported into the primary Sass file using the @import directive.
+* The `@import` directive lets you modularize your code. It's better than the CSS `@import` directive because it happens in the development environment, not as the page loads (causing additional HTTP requests and delays).
+* The `@mixin` directive lets you make groups of CSS declarations and reuse them many places, saving time, improving quality and, with good naming, makes your code easier to understand. They kind of look like JavaScript functions but they don't return values.
+* Some Sass tutorials use the example of using mixins to make vendor prefixes tolerable, but we have a better method with auto-prefixer.
+* To use a mixin, use the `@include` directive.
+* The `@extend` directive share CSS properties from one selector to another. It implements _inheritance_, where one selector takes on the properties of another selector and, well, _extends_ it. This has two benefits: 1) it allows you to naturally implement a design that has visual consistency and cohesiveness (visual elements have common characteristics, so their classes have common code) and 2) You write less code and you don't repeat yourself. Again, higher quality, better design.
+* Operators let you do simple math in your CSS directives, which can make your code easier to understand.
 
 ## Project organization
-* The Sass `@import` directive and the use of underscore names allows well-structured file organization. Names with leading underscores are not converted to CSS by themselves, they are imported into the primary SASS file. (http://thesassway.com/beginner/how-to-structure-a-sass-project). This is, like many of the techniques taught in this class, overkill for small projects but a matter of survival in larger projects.
+* The Sass `@import` directive and partials allow well-structured file organization. (http://thesassway.com/beginner/how-to-structure-a-sass-project). This, like many of the techniques taught in this class, is overkill for small projects but a matter of survival in larger projects.
 
 ## Responsive Design
 * Use variables to keep track of breakpoints (http://bradfrost.com/blog/post/7-habits-of-highly-effective-media-queries/)
