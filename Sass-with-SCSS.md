@@ -33,6 +33,12 @@ There's a short, cheap one here: http://abookapart.com/products/sass-for-web-des
 
 I have a copy you can look at if you like. There are others I can add to this list, but this one is scaled to the depth of the class. Should we recommend it?
 
+## Online resources
+
+* [The main Sass site] http://sass-lang.com/
+* [Sass Guidelines](http://sass-guidelin.es/)
+* [Sass Style Guide](https://css-tricks.com/sass-style-guide/)
+
 ## Interactive tutorials
 
 Are there any?
@@ -41,6 +47,7 @@ Are there any?
 
 ##Intro to Sass
 * How preprocessors work
+* How code plyagrounds tools (codepen.io and http://sassmeister.com/) help you play and learn
 * Variables & nesting
 * Parent & selectors
 * commenting and output styles
@@ -124,7 +131,7 @@ Incorporate into presentation/topic page
 * You can use operators, parentheses, functions, and other language features in CSS directives using a set of extensions called [SassScript](http://sass-lang.com/documentation/file.SASS_REFERENCE.html#sassscript).
 * As you learn JavaScript and SassScript together, you will notice many similarities (and a few differences).
 * Operators let you do simple math in your CSS directives, which can make your code easier to understand.
-* (**Functions**)[http://sass-lang.com/documentation/Sass/Script/Functions.html] provide lots of useful little behaviors that make working with colors, opacity, strings, numbers, lists, and other more esoteric things fun and easy.
+* [**Functions**](http://sass-lang.com/documentation/Sass/Script/Functions.html) provide lots of useful little behaviors that make working with colors, opacity, strings, numbers, lists, and other more esoteric things fun and easy.
 
 
 ## Responsive Design
