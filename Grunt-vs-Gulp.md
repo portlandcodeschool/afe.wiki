@@ -39,3 +39,11 @@ Factoids:
 
 
 ### Does it matter?
+
+
+#Gulp
+
+some of the tools in the chain help the programmer (Sass, for one). Some improve performance. http://yeoman.io/blog/performance-optimization.html
+
+In general, the front end of the tool chain lets you work like a human and the back end produces code that makes your pages snappy and the browser happy.
+
