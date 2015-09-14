@@ -24,10 +24,10 @@ None
 
 # In class activity:
 
-Review syllabus
-Review course overview
+* Review syllabus
+* Review course overview
 * Sass module with code-along
-* Task Automation module
+* [Task Automation presentation](http://slides.com/auraelius/task-automation)
 * Review assignment
 
 # Post-work
