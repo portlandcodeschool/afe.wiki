@@ -34,18 +34,15 @@ Review course overview
 
 Watch the following screencasts
 
+* http://teamtreehouse.com/library/sass-basics
+* http://teamtreehouse.com/library/advanced-sass
+
 Do three modules of this tutorial
 
 http://webdesign.tutsplus.com/series/the-command-line-for-web-design--cms-777
 Introduction (1)
 Grasping the Basics (2)
 Powering Up Front End Code (4)
-
-
-* Things the
-* students
-* will do
-* with links to assignments pages
 
 # Assessment
 
