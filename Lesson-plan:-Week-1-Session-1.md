@@ -27,7 +27,7 @@ None
 * Review syllabus
 * Review course overview
 * Sass module with code-along
-* [Task Automation presentation](http://slides.com/auraelius/task-automation)
+* [Task Automation presentation](http://slides.com/auraelius/task-automation-11)
 * Review assignment
 
 # Post-work
