@@ -20,24 +20,27 @@ _Describe what the students should be able to do after this module. These must b
 
 # Prework
 
-_This is work the student must do prior to class for this module._
-
-* Screencasts:
-* Reading:
+None
 
 # In class activity:
 
-_Things the students or instructors will do with links to exercise pages.Don't put exercises, assignments, or content in this document_
-
-* Things the
-* students
-* or instructors
-* will do
-* with links to exercise pages
+Review syllabus
+Review course overview
+* Sass module with code-along
+* Task Automation module
+* Review assignment
 
 # Post-work
 
-_Things the students or instructors will do with links to assignment pages. Don't put exercises, assignments, or content in this document_
+Watch the following screencasts
+
+Do three modules of this tutorial
+
+http://webdesign.tutsplus.com/series/the-command-line-for-web-design--cms-777
+Introduction (1)
+Grasping the Basics (2)
+Powering Up Front End Code (4)
+
 
 * Things the
 * students
