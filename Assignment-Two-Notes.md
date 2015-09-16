@@ -47,3 +47,14 @@ You do not need to do these steps this week in Assignment 2. You should consider
 0. Update the existing color palette to put the color values in variables and to use the new colors in the navigation menu, glossary, and footer.
 
 0. Convert the navigation to the Material Design language, using the button styling described here: https://www.google.com/design/spec/components/buttons.html
+
+
+# Other resources
+
+For a series of videos about Material Design, see the YouTube playlist
+https://www.youtube.com/watch?v=p4gmvHyuZzw&list=PLOU2XLYxmsIJFcNKpAV9B_aQmz2h68fw_
+
+To see how others are implementing Material Design, check out:
+
+* https://github.com/google/material-design-lite
+* http://materializecss.com/
