@@ -11,6 +11,7 @@ Rough steps:
 0. Watch this video: https://design.google.com/videos/making-material-design/
 0. Read this introduction: https://www.google.com/design/spec/material-design/introduction.html#
 0. (Optional/Extra) Read the background information at 
+
 * https://www.google.com/design/spec/what-is-material/environment.html, 
 * https://www.google.com/design/spec/what-is-material/material-properties.html
 * https://www.google.com/design/spec/what-is-material/elevation-shadows.html
