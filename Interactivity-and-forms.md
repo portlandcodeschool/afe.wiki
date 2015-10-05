@@ -1,10 +1,12 @@
-# The context is interactivity
 
 in-progress slide deck: https://slides.com/auraelius/interactivity/ 
 
 More info needed here
 
 # Focus: Forms
+
+The context is interactivity
+
 
 ## motivation: Forms are a critical part of web usability and commerce
 * Imagine a store, even the smallest Quick-E-Mart, where you had to fill out a form before they let you buy anything
@@ -54,8 +56,40 @@ Precursors include:
 * jQuery
 * Regular expressions
 
+## Lesson plan
 
-# Class activities notes
+### Outcomes:
+* Create a form in HTML that sends data to a server
+* Create CSS to style an lay out a form
+* Create JS to respond to form events and to read a form
+* Enhance form usability by validating form entries on the client side using a combination of HTML/CSS/JS
+
+### Class activities
+
+0. Identify learning resources
+  * MDN
+  * Codepen.io
+  * http://form-echo.herokuapp.com/
+  * CSS Tricks
+0. Code-along with codepen to identify HTML elements
+  * form element
+  * field elements
+  * Buttons
+0. Code-along with codepen to style forms
+0. Intro to validation: HTML validation.  Code-along with codepen to validate a field. 
+  * Identify what iss caught and what isn't
+0. Background on regular expressions
+  * Teach how to use regex101.com
+0. Background on form events and values
+  * Code along on reading a form and putting value in alert box
+0. Code along with codpen to validate a password field
+  * Seed the discussion with first event handler, first regular expression
+  * Describe the code structure to run multiple checks
+  * Challenge class with request for additional stranger and stranger checks
+
+
+
+
 
 From slack convo with Al & Kristin:
 
